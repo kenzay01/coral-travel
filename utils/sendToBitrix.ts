@@ -7,7 +7,7 @@ export async function sendToBitrix24(formData: {
 }) {
   try {
     const queryURL =
-      "https://crm-tour.bitrix24.eu/rest/1/mcomk2478f46fy48/crm.lead.add.json";
+      "https://crm-tour.bitrix24.eu/rest/9328/9eeqsbvcetys6kuj/crm.lead.add.json";
 
     const params = new URLSearchParams();
 
